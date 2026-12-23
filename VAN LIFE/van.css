@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F5F5;
+    color: #161616;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: #FFF7ED;
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    padding: 28px 26px;
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 900;
+    color: #000000;
+}
+
+.car {
+    padding: 12px 26px 40px;
+}
+
+.car a {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #201F1D;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#carButton {
+    background-color: #E17654;
+    color: white;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 28px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 18px 0 8px;
+    color: #161616;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 14px;
+    color: #161616;
+}
+
+p {
+    font-size: 15.5px;
+    line-height: 1.5;
+    margin: 0 0 24px;
+    color: #161616;
+}
+
+#cart {
+    width: 100%;
+    padding: 14px;
+    background-color: #FF8C38;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 0;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.footer {
+    width: 100%;
+    padding: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #252525;
+    color: #AAAAAA;
+    font-size: 14px;
+    font-weight: 500;
+}
